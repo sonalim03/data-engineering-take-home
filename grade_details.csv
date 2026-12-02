@@ -1,0 +1,540 @@
+student_id,assessment_id,category,due_at,submitted_at,raw_score,penalty_points,earned_points,points_possible,late_days,status,counted,dropped,name,section
+s1001,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 21:06:46,10.0,0.0,10.0,10.0,0,graded,True,False,Leo Rossi,A
+s1001,hw1,assignment,2026-09-18 23:59:00,2026-09-18 18:08:54,85.0,0.0,85.0,100.0,0,graded,True,False,Leo Rossi,A
+s1001,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 07:35:51,10.0,0.0,10.0,10.0,0,graded,True,False,Leo Rossi,A
+s1001,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 20:06:00,8.0,0.0,8.0,10.0,0,graded,True,False,Leo Rossi,A
+s1001,hw2,assignment,2026-10-16 23:59:00,2026-10-14 14:57:22,96.0,0.0,96.0,100.0,0,graded,True,False,Leo Rossi,A
+s1001,midterm,midterm,2026-10-23 23:59:00,2026-10-22 00:22:47,0.0,0.0,0.0,50.0,0,ungraded_excluded,False,False,Leo Rossi,A
+s1001,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 18:30:05,8.0,0.0,8.0,10.0,0,graded,True,False,Leo Rossi,A
+s1001,hw3,assignment,2026-11-06 23:59:00,2026-11-05 00:51:52,91.0,0.0,91.0,100.0,0,graded,True,False,Leo Rossi,A
+s1001,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 13:16:33,6.0,0.0,6.0,10.0,0,graded,True,True,Leo Rossi,A
+s1001,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Leo Rossi,A
+s1001,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Leo Rossi,A
+s1002,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 12:56:40,10.0,0.0,10.0,10.0,0,graded,True,False,Kwame Menon,A
+s1002,hw1,assignment,2026-09-18 23:59:00,2026-09-17 16:05:57,89.0,0.0,89.0,100.0,0,graded,True,False,Kwame Menon,A
+s1002,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 20:45:34,6.0,0.0,6.0,10.0,0,graded,True,True,Kwame Menon,A
+s1002,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 15:56:17,6.0,0.0,6.0,10.0,0,graded,True,False,Kwame Menon,A
+s1002,hw2,assignment,2026-10-16 23:59:00,2026-10-17 02:47:06,82.0,10.0,72.0,100.0,1,graded,True,False,Kwame Menon,A
+s1002,midterm,midterm,2026-10-23 23:59:00,2026-10-21 17:31:15,31.0,0.0,31.0,50.0,0,graded,True,False,Kwame Menon,A
+s1002,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 02:03:14,10.0,0.0,10.0,10.0,0,graded,True,False,Kwame Menon,A
+s1002,hw3,assignment,2026-11-06 23:59:00,2026-11-05 05:58:30,86.0,0.0,86.0,100.0,0,graded,True,False,Kwame Menon,A
+s1002,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 11:55:56,8.0,0.0,8.0,10.0,0,graded,True,False,Kwame Menon,A
+s1002,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Kwame Menon,A
+s1002,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Kwame Menon,A
+s1003,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 19:34:37,10.0,0.0,10.0,10.0,0,graded,True,False,Zara Byrne,A
+s1003,hw1,assignment,2026-09-18 23:59:00,2026-09-17 17:24:40,84.0,0.0,84.0,100.0,0,graded,True,False,Zara Byrne,A
+s1003,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 13:51:08,10.0,0.0,10.0,10.0,0,graded,True,False,Zara Byrne,A
+s1003,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 12:48:06,8.0,0.0,8.0,10.0,0,graded,True,True,Zara Byrne,A
+s1003,hw2,assignment,2026-10-16 23:59:00,2026-10-17 18:38:15,87.0,10.0,77.0,100.0,1,graded,True,False,Zara Byrne,A
+s1003,midterm,midterm,2026-10-23 23:59:00,2026-10-23 12:23:59,40.0,0.0,40.0,50.0,0,graded,True,False,Zara Byrne,A
+s1003,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 15:09:29,10.0,0.0,10.0,10.0,0,graded,True,False,Zara Byrne,A
+s1003,hw3,assignment,2026-11-06 23:59:00,2026-11-04 17:18:06,87.0,0.0,87.0,100.0,0,graded,True,False,Zara Byrne,A
+s1003,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 04:03:35,8.0,0.0,8.0,10.0,0,graded,True,False,Zara Byrne,A
+s1003,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Zara Byrne,A
+s1003,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Zara Byrne,A
+s1004,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 00:30:34,8.0,0.0,8.0,10.0,0,graded,True,False,Kai Ramirez,A
+s1004,hw1,assignment,2026-09-18 23:59:00,2026-09-16 06:48:47,69.0,0.0,69.0,100.0,0,graded,True,False,Kai Ramirez,A
+s1004,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 11:38:05,8.0,0.0,8.0,10.0,0,graded,True,False,Kai Ramirez,A
+s1004,quiz3,quiz,2026-10-09 23:59:00,2026-10-13 02:34:47,10.0,4.0,6.0,10.0,4,graded,True,True,Kai Ramirez,A
+s1004,hw2,assignment,2026-10-16 23:59:00,2026-10-17 06:44:25,64.0,10.0,54.0,100.0,1,graded,True,False,Kai Ramirez,A
+s1004,midterm,midterm,2026-10-23 23:59:00,2026-10-22 16:37:03,37.0,0.0,37.0,50.0,0,graded,True,False,Kai Ramirez,A
+s1004,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 20:08:46,8.0,0.0,8.0,10.0,0,graded,True,False,Kai Ramirez,A
+s1004,hw3,assignment,2026-11-06 23:59:00,2026-11-04 14:23:55,80.0,0.0,80.0,100.0,0,graded,True,False,Kai Ramirez,A
+s1004,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 16:53:28,8.0,0.0,8.0,10.0,0,graded,True,False,Kai Ramirez,A
+s1004,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Kai Ramirez,A
+s1004,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Kai Ramirez,A
+s1005,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 14:09:25,10.0,0.0,10.0,10.0,0,graded,True,False,Diego Brooks,A
+s1005,hw1,assignment,2026-09-18 23:59:00,2026-09-16 10:08:00,91.0,0.0,91.0,100.0,0,graded,True,False,Diego Brooks,A
+s1005,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 15:18:07,10.0,0.0,10.0,10.0,0,graded,True,False,Diego Brooks,A
+s1005,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 04:52:48,8.0,0.0,8.0,10.0,0,graded,True,True,Diego Brooks,A
+s1005,hw2,assignment,2026-10-16 23:59:00,2026-10-15 05:09:28,80.0,0.0,80.0,100.0,0,graded,True,False,Diego Brooks,A
+s1005,midterm,midterm,2026-10-23 23:59:00,2026-10-22 11:54:22,46.0,0.0,46.0,50.0,0,graded,True,False,Diego Brooks,A
+s1005,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 06:34:52,10.0,0.0,10.0,10.0,0,graded,True,False,Diego Brooks,A
+s1005,hw3,assignment,2026-11-06 23:59:00,,0.0,0.0,0.0,100.0,0,missing_zero,True,False,Diego Brooks,A
+s1005,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 14:42:38,10.0,0.0,10.0,10.0,0,graded,True,False,Diego Brooks,A
+s1005,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Diego Brooks,A
+s1005,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Diego Brooks,A
+s1006,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 17:22:03,10.0,0.0,10.0,10.0,0,graded,True,False,Grace Mensah,A
+s1006,hw1,assignment,2026-09-18 23:59:00,2026-09-17 12:46:24,97.0,0.0,97.0,100.0,0,graded,True,False,Grace Mensah,A
+s1006,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 06:16:19,10.0,0.0,10.0,10.0,0,graded,True,False,Grace Mensah,A
+s1006,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 19:09:04,8.0,0.0,8.0,10.0,0,graded,True,True,Grace Mensah,A
+s1006,hw2,assignment,2026-10-16 23:59:00,2026-10-15 11:30:04,88.0,0.0,88.0,100.0,0,graded,True,False,Grace Mensah,A
+s1006,midterm,midterm,2026-10-23 23:59:00,2026-10-22 11:06:34,47.0,0.0,47.0,50.0,0,graded,True,False,Grace Mensah,A
+s1006,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 05:03:18,10.0,0.0,10.0,10.0,0,graded,True,False,Grace Mensah,A
+s1006,hw3,assignment,2026-11-06 23:59:00,2026-11-04 20:57:08,79.0,0.0,79.0,100.0,0,graded,True,False,Grace Mensah,A
+s1006,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 06:57:32,10.0,0.0,10.0,10.0,0,graded,True,False,Grace Mensah,A
+s1006,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Grace Mensah,A
+s1006,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Grace Mensah,A
+s1007,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 22:11:12,10.0,0.0,10.0,10.0,0,graded,True,False,Lena Costa,A
+s1007,hw1,assignment,2026-09-18 23:59:00,2026-09-18 22:08:39,100.0,0.0,100.0,100.0,0,graded,True,False,Lena Costa,A
+s1007,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 16:32:14,8.0,0.0,8.0,10.0,0,graded,True,False,Lena Costa,A
+s1007,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 11:18:16,6.0,0.0,6.0,10.0,0,graded,True,True,Lena Costa,A
+s1007,hw2,assignment,2026-10-16 23:59:00,2026-10-15 10:30:41,81.0,0.0,81.0,100.0,0,graded,True,False,Lena Costa,A
+s1007,midterm,midterm,2026-10-23 23:59:00,2026-10-21 20:34:52,43.0,0.0,43.0,50.0,0,graded,True,False,Lena Costa,A
+s1007,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 01:40:35,8.0,0.0,8.0,10.0,0,graded,True,False,Lena Costa,A
+s1007,hw3,assignment,2026-11-06 23:59:00,2026-11-04 02:42:22,100.0,0.0,100.0,100.0,0,graded,True,False,Lena Costa,A
+s1007,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 10:50:08,6.0,0.0,6.0,10.0,0,graded,True,False,Lena Costa,A
+s1007,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Lena Costa,A
+s1007,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Lena Costa,A
+s1008,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 20:14:59,6.0,0.0,6.0,10.0,0,graded,True,False,Yuki Khan,A
+s1008,hw1,assignment,2026-09-18 23:59:00,2026-09-18 11:07:49,86.0,0.0,86.0,100.0,0,graded,True,False,Yuki Khan,A
+s1008,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 01:29:45,4.0,0.0,4.0,10.0,0,graded,True,True,Yuki Khan,A
+s1008,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 03:49:54,4.0,0.0,4.0,10.0,0,graded,True,False,Yuki Khan,A
+s1008,hw2,assignment,2026-10-16 23:59:00,2026-10-19 17:38:59,82.0,30.0,52.0,100.0,3,graded,True,False,Yuki Khan,A
+s1008,midterm,midterm,2026-10-23 23:59:00,2026-10-21 07:32:51,35.0,0.0,35.0,50.0,0,graded,True,False,Yuki Khan,A
+s1008,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 07:40:44,6.0,0.0,6.0,10.0,0,graded,True,False,Yuki Khan,A
+s1008,hw3,assignment,2026-11-06 23:59:00,2026-11-05 02:27:40,82.0,0.0,82.0,100.0,0,graded,True,False,Yuki Khan,A
+s1008,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 05:10:58,8.0,0.0,8.0,10.0,0,graded,True,False,Yuki Khan,A
+s1008,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Yuki Khan,A
+s1008,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Yuki Khan,A
+s1009,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 03:03:04,10.0,0.0,10.0,10.0,0,graded,True,False,Mateo Kim,A
+s1009,hw1,assignment,2026-09-18 23:59:00,2026-09-16 18:26:03,87.0,0.0,87.0,100.0,0,graded,True,False,Mateo Kim,A
+s1009,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 11:27:09,8.0,0.0,8.0,10.0,0,graded,True,True,Mateo Kim,A
+s1009,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 22:43:57,8.0,0.0,8.0,10.0,0,graded,True,False,Mateo Kim,A
+s1009,hw2,assignment,2026-10-16 23:59:00,2026-10-14 03:11:19,100.0,0.0,100.0,100.0,0,graded,True,False,Mateo Kim,A
+s1009,midterm,midterm,2026-10-23 23:59:00,2026-10-21 19:05:59,0.0,0.0,0.0,50.0,0,ungraded_excluded,False,False,Mateo Kim,A
+s1009,quiz4,quiz,2026-10-30 23:59:00,2026-11-01 17:05:41,10.0,2.0,8.0,10.0,2,graded,True,False,Mateo Kim,A
+s1009,hw3,assignment,2026-11-06 23:59:00,2026-11-05 13:26:24,85.0,0.0,85.0,100.0,0,graded,True,False,Mateo Kim,A
+s1009,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 00:28:29,8.0,0.0,8.0,10.0,0,graded,True,False,Mateo Kim,A
+s1009,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Mateo Kim,A
+s1009,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Mateo Kim,A
+s1010,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 11:52:45,4.0,0.0,4.0,10.0,0,graded,True,True,Daniel Liu,A
+s1010,hw1,assignment,2026-09-18 23:59:00,2026-09-18 03:47:17,54.0,0.0,54.0,100.0,0,graded,True,False,Daniel Liu,A
+s1010,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 11:42:01,4.0,0.0,4.0,10.0,0,graded,True,False,Daniel Liu,A
+s1010,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 23:01:44,4.0,0.0,4.0,10.0,0,graded,True,False,Daniel Liu,A
+s1010,hw2,assignment,2026-10-16 23:59:00,2026-10-15 18:01:15,55.0,0.0,55.0,100.0,0,graded,True,False,Daniel Liu,A
+s1010,midterm,midterm,2026-10-23 23:59:00,2026-10-22 03:03:28,26.0,0.0,26.0,50.0,0,graded,True,False,Daniel Liu,A
+s1010,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 09:45:55,6.0,0.0,6.0,10.0,0,graded,True,False,Daniel Liu,A
+s1010,hw3,assignment,2026-11-06 23:59:00,2026-11-04 12:22:51,65.0,0.0,65.0,100.0,0,graded,True,False,Daniel Liu,A
+s1010,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 23:30:41,4.0,0.0,4.0,10.0,0,graded,True,False,Daniel Liu,A
+s1010,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Daniel Liu,A
+s1010,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Daniel Liu,A
+s1011,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 13:47:12,10.0,0.0,10.0,10.0,0,graded,True,False,Samuel Farah,A
+s1011,hw1,assignment,2026-09-18 23:59:00,2026-09-16 09:22:27,92.0,0.0,92.0,100.0,0,graded,True,False,Samuel Farah,A
+s1011,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 14:17:29,8.0,0.0,8.0,10.0,0,graded,True,False,Samuel Farah,A
+s1011,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 12:21:26,8.0,0.0,8.0,10.0,0,graded,True,False,Samuel Farah,A
+s1011,hw2,assignment,2026-10-16 23:59:00,2026-10-15 20:27:50,100.0,0.0,100.0,100.0,0,graded,True,False,Samuel Farah,A
+s1011,midterm,midterm,2026-10-23 23:59:00,2026-10-21 22:11:59,44.0,0.0,44.0,50.0,0,graded,True,False,Samuel Farah,A
+s1011,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 10:59:19,8.0,0.0,8.0,10.0,0,graded,True,False,Samuel Farah,A
+s1011,hw3,assignment,2026-11-06 23:59:00,2026-11-04 22:12:34,91.0,0.0,91.0,100.0,0,graded,True,False,Samuel Farah,A
+s1011,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 08:44:29,6.0,0.0,6.0,10.0,0,graded,True,True,Samuel Farah,A
+s1011,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Samuel Farah,A
+s1011,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Samuel Farah,A
+s1012,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 01:37:31,6.0,0.0,6.0,10.0,0,graded,True,False,Aisha Fischer,A
+s1012,hw1,assignment,2026-09-18 23:59:00,2026-09-17 14:44:12,76.0,0.0,76.0,100.0,0,graded,True,False,Aisha Fischer,A
+s1012,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 07:32:29,8.0,0.0,8.0,10.0,0,graded,True,False,Aisha Fischer,A
+s1012,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 10:38:02,6.0,0.0,6.0,10.0,0,graded,True,False,Aisha Fischer,A
+s1012,hw2,assignment,2026-10-16 23:59:00,2026-10-15 00:00:15,69.0,0.0,69.0,100.0,0,graded,True,False,Aisha Fischer,A
+s1012,midterm,midterm,2026-10-23 23:59:00,2026-10-21 22:38:42,0.0,0.0,0.0,50.0,0,ungraded_excluded,False,False,Aisha Fischer,A
+s1012,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 01:59:03,10.0,0.0,10.0,10.0,0,graded,True,False,Aisha Fischer,A
+s1012,hw3,assignment,2026-11-06 23:59:00,2026-11-05 05:16:33,68.0,0.0,68.0,100.0,0,graded,True,False,Aisha Fischer,A
+s1012,quiz5,quiz,2026-11-13 23:59:00,,0.0,0.0,0.0,10.0,0,missing_zero,True,True,Aisha Fischer,A
+s1012,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Aisha Fischer,A
+s1012,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Aisha Fischer,A
+s1013,quiz1,quiz,2026-09-11 23:59:00,2026-09-12 08:00:33,10.0,1.0,9.0,10.0,1,graded,True,False,Nia Haddad,A
+s1013,hw1,assignment,2026-09-18 23:59:00,2026-09-18 19:28:18,84.0,0.0,84.0,100.0,0,graded,True,False,Nia Haddad,A
+s1013,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 05:27:46,10.0,0.0,10.0,10.0,0,graded,True,False,Nia Haddad,A
+s1013,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 06:17:16,8.0,0.0,8.0,10.0,0,graded,True,False,Nia Haddad,A
+s1013,hw2,assignment,2026-10-16 23:59:00,,0.0,0.0,0.0,100.0,0,missing_zero,True,False,Nia Haddad,A
+s1013,midterm,midterm,2026-10-23 23:59:00,2026-10-21 23:04:59,49.0,0.0,49.0,50.0,0,graded,True,False,Nia Haddad,A
+s1013,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 01:51:42,10.0,0.0,10.0,10.0,0,graded,True,False,Nia Haddad,A
+s1013,hw3,assignment,2026-11-06 23:59:00,2026-11-05 02:16:43,0.0,0.0,0.0,100.0,0,ungraded_excluded,False,False,Nia Haddad,A
+s1013,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 01:09:08,4.0,0.0,4.0,10.0,0,graded,True,True,Nia Haddad,A
+s1013,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Nia Haddad,A
+s1013,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Nia Haddad,A
+s1014,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 01:16:14,10.0,0.0,10.0,10.0,0,graded,True,False,Fatima Eze,A
+s1014,hw1,assignment,2026-09-18 23:59:00,2026-09-17 22:05:19,74.0,0.0,74.0,100.0,0,graded,True,False,Fatima Eze,A
+s1014,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 07:59:18,6.0,0.0,6.0,10.0,0,graded,True,True,Fatima Eze,A
+s1014,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 06:19:52,10.0,0.0,10.0,10.0,0,graded,True,False,Fatima Eze,A
+s1014,hw2,assignment,2026-10-16 23:59:00,2026-10-16 01:20:33,88.0,0.0,88.0,100.0,0,graded,True,False,Fatima Eze,A
+s1014,midterm,midterm,2026-10-23 23:59:00,2026-10-23 15:45:05,43.0,0.0,43.0,50.0,0,graded,True,False,Fatima Eze,A
+s1014,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 05:14:41,8.0,0.0,8.0,10.0,0,graded,True,False,Fatima Eze,A
+s1014,hw3,assignment,2026-11-06 23:59:00,2026-11-05 13:25:54,81.0,0.0,81.0,100.0,0,graded,True,False,Fatima Eze,A
+s1014,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 11:27:50,6.0,0.0,6.0,10.0,0,graded,True,False,Fatima Eze,A
+s1014,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Fatima Eze,A
+s1014,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Fatima Eze,A
+s1015,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 22:36:43,8.0,0.0,8.0,10.0,0,graded,True,False,Lucas Rahman,A
+s1015,hw1,assignment,2026-09-18 23:59:00,2026-09-17 08:06:55,78.0,0.0,78.0,100.0,0,graded,True,False,Lucas Rahman,A
+s1015,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 03:17:26,8.0,0.0,8.0,10.0,0,graded,True,False,Lucas Rahman,A
+s1015,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 04:57:46,6.0,0.0,6.0,10.0,0,graded,True,True,Lucas Rahman,A
+s1015,hw2,assignment,2026-10-16 23:59:00,2026-10-15 00:24:26,71.0,0.0,71.0,100.0,0,graded,True,False,Lucas Rahman,A
+s1015,midterm,midterm,2026-10-23 23:59:00,2026-10-21 09:24:37,42.0,0.0,42.0,50.0,0,graded,True,False,Lucas Rahman,A
+s1015,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 10:59:46,8.0,0.0,8.0,10.0,0,graded,True,False,Lucas Rahman,A
+s1015,hw3,assignment,2026-11-06 23:59:00,2026-11-06 16:26:21,74.0,0.0,74.0,100.0,0,graded,True,False,Lucas Rahman,A
+s1015,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 13:34:24,10.0,0.0,10.0,10.0,0,graded,True,False,Lucas Rahman,A
+s1015,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Lucas Rahman,A
+s1015,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Lucas Rahman,A
+s1016,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 12:28:36,8.0,0.0,8.0,10.0,0,graded,True,False,Elena Larsen,A
+s1016,hw1,assignment,2026-09-18 23:59:00,2026-09-18 02:10:56,66.0,0.0,66.0,100.0,0,graded,True,False,Elena Larsen,A
+s1016,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 12:57:17,10.0,0.0,10.0,10.0,0,graded,True,False,Elena Larsen,A
+s1016,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 05:15:36,6.0,0.0,6.0,10.0,0,graded,True,True,Elena Larsen,A
+s1016,hw2,assignment,2026-10-16 23:59:00,2026-10-16 01:09:25,82.0,0.0,82.0,100.0,0,graded,True,False,Elena Larsen,A
+s1016,midterm,midterm,2026-10-23 23:59:00,2026-10-21 02:33:31,47.0,0.0,47.0,50.0,0,graded,True,False,Elena Larsen,A
+s1016,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 21:30:16,6.0,0.0,6.0,10.0,0,graded,True,False,Elena Larsen,A
+s1016,hw3,assignment,2026-11-06 23:59:00,2026-11-04 22:57:38,80.0,0.0,80.0,100.0,0,graded,True,False,Elena Larsen,A
+s1016,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 15:30:08,8.0,0.0,8.0,10.0,0,graded,True,False,Elena Larsen,A
+s1016,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Elena Larsen,A
+s1016,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Elena Larsen,A
+s1017,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 03:36:20,8.0,0.0,8.0,10.0,0,graded,True,False,Ama Silva,A
+s1017,hw1,assignment,2026-09-18 23:59:00,2026-09-16 19:08:02,61.0,0.0,61.0,100.0,0,graded,True,False,Ama Silva,A
+s1017,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 19:31:18,6.0,0.0,6.0,10.0,0,graded,True,False,Ama Silva,A
+s1017,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 11:13:29,8.0,0.0,8.0,10.0,0,graded,True,False,Ama Silva,A
+s1017,hw2,assignment,2026-10-16 23:59:00,2026-10-17 13:00:41,64.0,10.0,54.0,100.0,1,graded,True,False,Ama Silva,A
+s1017,midterm,midterm,2026-10-23 23:59:00,2026-10-22 11:14:36,23.0,0.0,23.0,50.0,0,graded,True,False,Ama Silva,A
+s1017,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 04:09:24,4.0,0.0,4.0,10.0,0,graded,True,False,Ama Silva,A
+s1017,hw3,assignment,2026-11-06 23:59:00,2026-11-06 00:14:10,55.0,0.0,55.0,100.0,0,graded,True,False,Ama Silva,A
+s1017,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 13:16:48,2.0,0.0,2.0,10.0,0,graded,True,True,Ama Silva,A
+s1017,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Ama Silva,A
+s1017,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Ama Silva,A
+s1018,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 12:49:50,10.0,0.0,10.0,10.0,0,graded,True,False,Dev Iyer,A
+s1018,hw1,assignment,2026-09-18 23:59:00,2026-09-18 07:40:57,70.0,0.0,70.0,100.0,0,graded,True,False,Dev Iyer,A
+s1018,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 21:44:39,8.0,0.0,8.0,10.0,0,graded,True,False,Dev Iyer,A
+s1018,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 05:43:13,4.0,0.0,4.0,10.0,0,graded,True,False,Dev Iyer,A
+s1018,hw2,assignment,2026-10-16 23:59:00,2026-10-14 03:44:14,52.0,0.0,52.0,100.0,0,graded,True,False,Dev Iyer,A
+s1018,midterm,midterm,2026-10-23 23:59:00,2026-10-23 18:43:28,15.0,0.0,15.0,50.0,0,graded,True,False,Dev Iyer,A
+s1018,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 13:49:23,2.0,0.0,2.0,10.0,0,graded,True,True,Dev Iyer,A
+s1018,hw3,assignment,2026-11-06 23:59:00,2026-11-05 13:29:18,0.0,0.0,0.0,100.0,0,ungraded_excluded,False,False,Dev Iyer,A
+s1018,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 08:12:15,4.0,0.0,4.0,10.0,0,graded,True,False,Dev Iyer,A
+s1018,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Dev Iyer,A
+s1018,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Dev Iyer,A
+s1019,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 14:43:05,10.0,0.0,10.0,10.0,0,graded,True,False,Tariq Chen,A
+s1019,hw1,assignment,2026-09-18 23:59:00,2026-09-16 17:34:38,93.0,0.0,93.0,100.0,0,graded,True,False,Tariq Chen,A
+s1019,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 05:26:43,8.0,0.0,8.0,10.0,0,graded,True,False,Tariq Chen,A
+s1019,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 19:52:15,8.0,0.0,8.0,10.0,0,graded,True,False,Tariq Chen,A
+s1019,hw2,assignment,2026-10-16 23:59:00,2026-10-16 01:30:35,71.0,0.0,71.0,100.0,0,graded,True,False,Tariq Chen,A
+s1019,midterm,midterm,2026-10-23 23:59:00,2026-10-21 04:47:54,45.0,0.0,45.0,50.0,0,graded,True,False,Tariq Chen,A
+s1019,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 21:32:00,10.0,0.0,10.0,10.0,0,graded,True,False,Tariq Chen,A
+s1019,hw3,assignment,2026-11-06 23:59:00,2026-11-05 00:50:34,0.0,0.0,0.0,100.0,0,ungraded_excluded,False,False,Tariq Chen,A
+s1019,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 14:57:44,4.0,0.0,4.0,10.0,0,graded,True,True,Tariq Chen,A
+s1019,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Tariq Chen,A
+s1019,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Tariq Chen,A
+s1020,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 07:51:45,10.0,0.0,10.0,10.0,0,graded,True,False,Ivan Nair,A
+s1020,hw1,assignment,2026-09-18 23:59:00,,0.0,0.0,0.0,100.0,0,missing_zero,True,False,Ivan Nair,A
+s1020,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 21:43:23,8.0,0.0,8.0,10.0,0,graded,True,True,Ivan Nair,A
+s1020,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 17:31:52,8.0,0.0,8.0,10.0,0,graded,True,False,Ivan Nair,A
+s1020,hw2,assignment,2026-10-16 23:59:00,2026-10-15 22:58:27,100.0,0.0,100.0,100.0,0,graded,True,False,Ivan Nair,A
+s1020,midterm,midterm,2026-10-23 23:59:00,2026-10-21 23:08:32,36.0,0.0,36.0,50.0,0,graded,True,False,Ivan Nair,A
+s1020,quiz4,quiz,2026-10-30 23:59:00,2026-10-31 08:42:56,10.0,1.0,9.0,10.0,1,graded,True,False,Ivan Nair,A
+s1020,hw3,assignment,2026-11-06 23:59:00,2026-11-06 00:53:22,100.0,0.0,100.0,100.0,0,graded,True,False,Ivan Nair,A
+s1020,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 05:33:03,8.0,0.0,8.0,10.0,0,graded,True,False,Ivan Nair,A
+s1020,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Ivan Nair,A
+s1020,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Ivan Nair,A
+s1021,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 06:00:09,8.0,0.0,8.0,10.0,0,graded,True,False,Emma Cohen,A
+s1021,hw1,assignment,2026-09-18 23:59:00,2026-09-18 21:13:35,82.0,0.0,82.0,100.0,0,graded,True,False,Emma Cohen,A
+s1021,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 09:47:06,2.0,0.0,2.0,10.0,0,graded,True,True,Emma Cohen,A
+s1021,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 03:01:21,4.0,0.0,4.0,10.0,0,graded,True,False,Emma Cohen,A
+s1021,hw2,assignment,2026-10-16 23:59:00,2026-10-14 20:53:12,69.0,0.0,69.0,100.0,0,graded,True,False,Emma Cohen,A
+s1021,midterm,midterm,2026-10-23 23:59:00,2026-10-22 19:59:20,26.0,0.0,26.0,50.0,0,graded,True,False,Emma Cohen,A
+s1021,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 18:10:15,6.0,0.0,6.0,10.0,0,graded,True,False,Emma Cohen,A
+s1021,hw3,assignment,2026-11-06 23:59:00,2026-11-05 23:18:15,70.0,0.0,70.0,100.0,0,graded,True,False,Emma Cohen,A
+s1021,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 06:36:00,6.0,0.0,6.0,10.0,0,graded,True,False,Emma Cohen,A
+s1021,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Emma Cohen,A
+s1021,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Emma Cohen,A
+s1022,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 19:35:26,10.0,0.0,10.0,10.0,0,graded,True,False,Arjun Reid,A
+s1022,hw1,assignment,2026-09-18 23:59:00,2026-09-18 00:29:01,71.0,0.0,71.0,100.0,0,graded,True,False,Arjun Reid,A
+s1022,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 07:38:48,8.0,0.0,8.0,10.0,0,graded,True,False,Arjun Reid,A
+s1022,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 09:54:34,4.0,0.0,4.0,10.0,0,graded,True,True,Arjun Reid,A
+s1022,hw2,assignment,2026-10-16 23:59:00,2026-10-17 04:20:43,64.0,10.0,54.0,100.0,1,graded,True,False,Arjun Reid,A
+s1022,midterm,midterm,2026-10-23 23:59:00,2026-10-21 12:12:59,40.0,0.0,40.0,50.0,0,graded,True,False,Arjun Reid,A
+s1022,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 09:50:06,8.0,0.0,8.0,10.0,0,graded,True,False,Arjun Reid,A
+s1022,hw3,assignment,2026-11-06 23:59:00,,0.0,0.0,0.0,100.0,0,missing_zero,True,False,Arjun Reid,A
+s1022,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 04:40:55,4.0,0.0,4.0,10.0,0,graded,True,False,Arjun Reid,A
+s1022,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Arjun Reid,A
+s1022,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Arjun Reid,A
+s1023,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 11:26:49,8.0,0.0,8.0,10.0,0,graded,True,False,Hana Moreau,A
+s1023,hw1,assignment,2026-09-18 23:59:00,2026-09-18 05:19:11,72.0,0.0,72.0,100.0,0,graded,True,False,Hana Moreau,A
+s1023,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 10:27:39,8.0,0.0,8.0,10.0,0,graded,True,False,Hana Moreau,A
+s1023,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 09:37:30,4.0,0.0,4.0,10.0,0,graded,True,True,Hana Moreau,A
+s1023,hw2,assignment,2026-10-16 23:59:00,2026-10-14 17:13:29,72.0,0.0,72.0,100.0,0,graded,True,False,Hana Moreau,A
+s1023,midterm,midterm,2026-10-23 23:59:00,2026-10-21 11:45:20,35.0,0.0,35.0,50.0,0,graded,True,False,Hana Moreau,A
+s1023,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 15:05:07,10.0,0.0,10.0,10.0,0,graded,True,False,Hana Moreau,A
+s1023,hw3,assignment,2026-11-06 23:59:00,2026-11-06 18:15:06,88.0,0.0,88.0,100.0,0,graded,True,False,Hana Moreau,A
+s1023,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 20:30:11,6.0,0.0,6.0,10.0,0,graded,True,False,Hana Moreau,A
+s1023,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Hana Moreau,A
+s1023,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Hana Moreau,A
+s1024,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 00:21:43,6.0,0.0,6.0,10.0,0,graded,True,False,Rosa Owusu,A
+s1024,hw1,assignment,2026-09-18 23:59:00,2026-09-17 03:09:44,76.0,0.0,76.0,100.0,0,graded,True,False,Rosa Owusu,A
+s1024,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 00:14:07,8.0,0.0,8.0,10.0,0,graded,True,False,Rosa Owusu,A
+s1024,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 07:14:54,8.0,0.0,8.0,10.0,0,graded,True,False,Rosa Owusu,A
+s1024,hw2,assignment,2026-10-16 23:59:00,2026-10-15 10:27:29,60.0,0.0,60.0,100.0,0,graded,True,False,Rosa Owusu,A
+s1024,midterm,midterm,2026-10-23 23:59:00,2026-10-22 13:51:04,35.0,0.0,35.0,50.0,0,graded,True,False,Rosa Owusu,A
+s1024,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 09:23:47,4.0,0.0,4.0,10.0,0,graded,True,True,Rosa Owusu,A
+s1024,hw3,assignment,2026-11-06 23:59:00,2026-11-06 06:44:09,0.0,0.0,0.0,100.0,0,ungraded_excluded,False,False,Rosa Owusu,A
+s1024,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 02:09:35,6.0,0.0,6.0,10.0,0,graded,True,False,Rosa Owusu,A
+s1024,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Rosa Owusu,A
+s1024,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Rosa Owusu,A
+s1025,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 09:53:39,8.0,0.0,8.0,10.0,0,graded,True,False,Jonah Weiss,B
+s1025,hw1,assignment,2026-09-18 23:59:00,2026-09-19 13:43:20,73.0,10.0,63.0,100.0,1,graded,True,False,Jonah Weiss,B
+s1025,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 16:10:26,6.0,0.0,6.0,10.0,0,graded,True,True,Jonah Weiss,B
+s1025,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 23:32:15,10.0,0.0,10.0,10.0,0,graded,True,False,Jonah Weiss,B
+s1025,hw2,assignment,2026-10-16 23:59:00,2026-10-15 17:50:32,85.0,0.0,85.0,100.0,0,graded,True,False,Jonah Weiss,B
+s1025,midterm,midterm,2026-10-23 23:59:00,2026-10-21 16:32:44,23.0,0.0,23.0,50.0,0,graded,True,False,Jonah Weiss,B
+s1025,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 06:28:55,6.0,0.0,6.0,10.0,0,graded,True,False,Jonah Weiss,B
+s1025,hw3,assignment,2026-11-06 23:59:00,2026-11-05 16:04:01,60.0,0.0,60.0,100.0,0,graded,True,False,Jonah Weiss,B
+s1025,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 04:22:50,8.0,0.0,8.0,10.0,0,graded,True,False,Jonah Weiss,B
+s1025,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Jonah Weiss,B
+s1025,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Jonah Weiss,B
+s1026,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 18:13:06,10.0,0.0,10.0,10.0,0,graded,True,False,Ethan Tanaka,B
+s1026,hw1,assignment,2026-09-18 23:59:00,2026-09-17 00:22:41,94.0,0.0,94.0,100.0,0,graded,True,False,Ethan Tanaka,B
+s1026,quiz2,quiz,2026-09-25 23:59:00,,0.0,0.0,0.0,10.0,0,missing_zero,True,True,Ethan Tanaka,B
+s1026,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 17:02:54,8.0,0.0,8.0,10.0,0,graded,True,False,Ethan Tanaka,B
+s1026,hw2,assignment,2026-10-16 23:59:00,2026-10-14 17:47:43,83.0,0.0,83.0,100.0,0,graded,True,False,Ethan Tanaka,B
+s1026,midterm,midterm,2026-10-23 23:59:00,2026-10-21 21:53:15,47.0,0.0,47.0,50.0,0,graded,True,False,Ethan Tanaka,B
+s1026,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 09:22:12,10.0,0.0,10.0,10.0,0,graded,True,False,Ethan Tanaka,B
+s1026,hw3,assignment,2026-11-06 23:59:00,2026-11-06 12:41:43,82.0,0.0,82.0,100.0,0,graded,True,False,Ethan Tanaka,B
+s1026,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 18:00:41,6.0,0.0,6.0,10.0,0,graded,True,False,Ethan Tanaka,B
+s1026,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Ethan Tanaka,B
+s1026,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Ethan Tanaka,B
+s1027,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 21:06:33,6.0,0.0,6.0,10.0,0,graded,True,False,Maya Sato,B
+s1027,hw1,assignment,2026-09-18 23:59:00,2026-09-17 04:01:51,91.0,0.0,91.0,100.0,0,graded,True,False,Maya Sato,B
+s1027,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 21:56:04,6.0,0.0,6.0,10.0,0,graded,True,False,Maya Sato,B
+s1027,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 08:47:07,2.0,0.0,2.0,10.0,0,graded,True,True,Maya Sato,B
+s1027,hw2,assignment,2026-10-16 23:59:00,2026-10-16 08:45:45,70.0,0.0,70.0,100.0,0,graded,True,False,Maya Sato,B
+s1027,midterm,midterm,2026-10-23 23:59:00,2026-10-21 06:49:56,0.0,0.0,0.0,50.0,0,ungraded_excluded,False,False,Maya Sato,B
+s1027,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 00:49:53,10.0,0.0,10.0,10.0,0,graded,True,False,Maya Sato,B
+s1027,hw3,assignment,2026-11-06 23:59:00,2026-11-05 17:36:42,64.0,0.0,64.0,100.0,0,graded,True,False,Maya Sato,B
+s1027,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 18:32:15,8.0,0.0,8.0,10.0,0,graded,True,False,Maya Sato,B
+s1027,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Maya Sato,B
+s1027,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Maya Sato,B
+s1028,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 21:37:51,6.0,0.0,6.0,10.0,0,graded,True,False,Aarav Boateng,B
+s1028,hw1,assignment,2026-09-18 23:59:00,2026-09-17 12:01:02,60.0,0.0,60.0,100.0,0,graded,True,False,Aarav Boateng,B
+s1028,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 22:21:53,6.0,0.0,6.0,10.0,0,graded,True,False,Aarav Boateng,B
+s1028,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 13:18:29,8.0,0.0,8.0,10.0,0,graded,True,False,Aarav Boateng,B
+s1028,hw2,assignment,2026-10-16 23:59:00,2026-10-15 13:19:20,71.0,0.0,71.0,100.0,0,graded,True,False,Aarav Boateng,B
+s1028,midterm,midterm,2026-10-23 23:59:00,2026-10-22 01:10:56,0.0,0.0,0.0,50.0,0,ungraded_excluded,False,False,Aarav Boateng,B
+s1028,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 06:26:11,2.0,0.0,2.0,10.0,0,graded,True,True,Aarav Boateng,B
+s1028,hw3,assignment,2026-11-06 23:59:00,2026-11-05 05:54:58,57.0,0.0,57.0,100.0,0,graded,True,False,Aarav Boateng,B
+s1028,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 12:45:22,2.0,0.0,2.0,10.0,0,graded,True,False,Aarav Boateng,B
+s1028,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Aarav Boateng,B
+s1028,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Aarav Boateng,B
+s1029,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 15:45:00,6.0,0.0,6.0,10.0,0,graded,True,False,Nora Bello,B
+s1029,hw1,assignment,2026-09-18 23:59:00,2026-09-17 00:35:51,75.0,0.0,75.0,100.0,0,graded,True,False,Nora Bello,B
+s1029,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 18:10:11,4.0,0.0,4.0,10.0,0,graded,True,True,Nora Bello,B
+s1029,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 06:08:09,6.0,0.0,6.0,10.0,0,graded,True,False,Nora Bello,B
+s1029,hw2,assignment,2026-10-16 23:59:00,2026-10-16 22:57:22,87.0,0.0,87.0,100.0,0,graded,True,False,Nora Bello,B
+s1029,midterm,midterm,2026-10-23 23:59:00,2026-10-22 14:47:46,40.0,0.0,40.0,50.0,0,graded,True,False,Nora Bello,B
+s1029,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 03:54:27,8.0,0.0,8.0,10.0,0,graded,True,False,Nora Bello,B
+s1029,hw3,assignment,2026-11-06 23:59:00,2026-11-07 10:53:58,84.0,10.0,74.0,100.0,1,graded,True,False,Nora Bello,B
+s1029,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 04:01:23,6.0,0.0,6.0,10.0,0,graded,True,False,Nora Bello,B
+s1029,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Nora Bello,B
+s1029,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Nora Bello,B
+s1030,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 14:21:23,10.0,0.0,10.0,10.0,0,graded,True,False,Hugo Lopez,B
+s1030,hw1,assignment,2026-09-18 23:59:00,2026-09-16 19:02:33,87.0,0.0,87.0,100.0,0,graded,True,False,Hugo Lopez,B
+s1030,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 05:02:23,6.0,0.0,6.0,10.0,0,graded,True,True,Hugo Lopez,B
+s1030,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 12:36:02,8.0,0.0,8.0,10.0,0,graded,True,False,Hugo Lopez,B
+s1030,hw2,assignment,2026-10-16 23:59:00,2026-10-14 18:32:36,94.0,0.0,94.0,100.0,0,graded,True,False,Hugo Lopez,B
+s1030,midterm,midterm,2026-10-23 23:59:00,2026-10-23 02:57:35,31.0,0.0,31.0,50.0,0,graded,True,False,Hugo Lopez,B
+s1030,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 06:02:42,10.0,0.0,10.0,10.0,0,graded,True,False,Hugo Lopez,B
+s1030,hw3,assignment,2026-11-06 23:59:00,2026-11-05 08:23:07,86.0,0.0,86.0,100.0,0,graded,True,False,Hugo Lopez,B
+s1030,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 07:01:07,8.0,0.0,8.0,10.0,0,graded,True,False,Hugo Lopez,B
+s1030,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Hugo Lopez,B
+s1030,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Hugo Lopez,B
+s1031,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 18:04:52,10.0,0.0,10.0,10.0,0,graded,True,False,Chloe Novak,B
+s1031,hw1,assignment,2026-09-18 23:59:00,2026-09-18 02:04:35,100.0,0.0,100.0,100.0,0,graded,True,False,Chloe Novak,B
+s1031,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 12:09:58,10.0,0.0,10.0,10.0,0,graded,True,False,Chloe Novak,B
+s1031,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 07:14:16,8.0,0.0,8.0,10.0,0,graded,True,True,Chloe Novak,B
+s1031,hw2,assignment,2026-10-16 23:59:00,2026-10-15 08:35:14,96.0,0.0,96.0,100.0,0,graded,True,False,Chloe Novak,B
+s1031,midterm,midterm,2026-10-23 23:59:00,2026-10-21 07:55:52,47.0,0.0,47.0,50.0,0,graded,True,False,Chloe Novak,B
+s1031,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 06:01:53,10.0,0.0,10.0,10.0,0,graded,True,False,Chloe Novak,B
+s1031,hw3,assignment,2026-11-06 23:59:00,2026-11-07 11:04:52,100.0,10.0,90.0,100.0,1,graded,True,False,Chloe Novak,B
+s1031,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 21:17:21,8.0,0.0,8.0,10.0,0,graded,True,False,Chloe Novak,B
+s1031,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Chloe Novak,B
+s1031,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Chloe Novak,B
+s1032,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 10:48:19,10.0,0.0,10.0,10.0,0,graded,True,False,Sofia Hoffman,B
+s1032,hw1,assignment,2026-09-18 23:59:00,2026-09-17 18:37:25,96.0,0.0,96.0,100.0,0,graded,True,False,Sofia Hoffman,B
+s1032,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 01:48:13,6.0,0.0,6.0,10.0,0,graded,True,True,Sofia Hoffman,B
+s1032,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 22:55:37,8.0,0.0,8.0,10.0,0,graded,True,False,Sofia Hoffman,B
+s1032,hw2,assignment,2026-10-16 23:59:00,2026-10-16 16:48:13,87.0,0.0,87.0,100.0,0,graded,True,False,Sofia Hoffman,B
+s1032,midterm,midterm,2026-10-23 23:59:00,2026-10-23 02:47:14,41.0,0.0,41.0,50.0,0,graded,True,False,Sofia Hoffman,B
+s1032,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 06:48:07,10.0,0.0,10.0,10.0,0,graded,True,False,Sofia Hoffman,B
+s1032,hw3,assignment,2026-11-06 23:59:00,2026-11-05 18:31:57,91.0,0.0,91.0,100.0,0,graded,True,False,Sofia Hoffman,B
+s1032,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 11:29:29,8.0,0.0,8.0,10.0,0,graded,True,False,Sofia Hoffman,B
+s1032,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Sofia Hoffman,B
+s1032,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Sofia Hoffman,B
+s1033,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 22:11:37,10.0,0.0,10.0,10.0,0,graded,True,False,Priya Asante,B
+s1033,hw1,assignment,2026-09-18 23:59:00,2026-09-16 05:36:56,84.0,0.0,84.0,100.0,0,graded,True,False,Priya Asante,B
+s1033,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 02:28:27,8.0,0.0,8.0,10.0,0,graded,True,False,Priya Asante,B
+s1033,quiz3,quiz,2026-10-09 23:59:00,,0.0,0.0,0.0,10.0,0,missing_zero,True,True,Priya Asante,B
+s1033,hw2,assignment,2026-10-16 23:59:00,2026-10-16 22:27:34,64.0,0.0,64.0,100.0,0,graded,True,False,Priya Asante,B
+s1033,midterm,midterm,2026-10-23 23:59:00,2026-10-23 14:30:48,36.0,0.0,36.0,50.0,0,graded,True,False,Priya Asante,B
+s1033,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 09:53:59,6.0,0.0,6.0,10.0,0,graded,True,False,Priya Asante,B
+s1033,hw3,assignment,2026-11-06 23:59:00,2026-11-04 12:56:30,93.0,0.0,93.0,100.0,0,graded,True,False,Priya Asante,B
+s1033,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 03:31:18,10.0,0.0,10.0,10.0,0,graded,True,False,Priya Asante,B
+s1033,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Priya Asante,B
+s1033,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Priya Asante,B
+s1034,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 13:14:36,6.0,0.0,6.0,10.0,0,graded,True,False,Ana Duarte,B
+s1034,hw1,assignment,2026-09-18 23:59:00,2026-09-21 02:25:20,76.0,30.0,46.0,100.0,3,graded,True,False,Ana Duarte,B
+s1034,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 18:59:23,4.0,0.0,4.0,10.0,0,graded,True,True,Ana Duarte,B
+s1034,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 16:27:05,8.0,0.0,8.0,10.0,0,graded,True,False,Ana Duarte,B
+s1034,hw2,assignment,2026-10-16 23:59:00,2026-10-15 16:26:46,92.0,0.0,92.0,100.0,0,graded,True,False,Ana Duarte,B
+s1034,midterm,midterm,2026-10-23 23:59:00,2026-10-22 07:27:29,39.0,0.0,39.0,50.0,0,graded,True,False,Ana Duarte,B
+s1034,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 02:17:55,10.0,0.0,10.0,10.0,0,graded,True,False,Ana Duarte,B
+s1034,hw3,assignment,2026-11-06 23:59:00,2026-11-07 17:30:38,0.0,0.0,0.0,100.0,0,ungraded_excluded,False,False,Ana Duarte,B
+s1034,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 19:46:51,6.0,0.0,6.0,10.0,0,graded,True,False,Ana Duarte,B
+s1034,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Ana Duarte,B
+s1034,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Ana Duarte,B
+s1035,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 06:45:08,6.0,0.0,6.0,10.0,0,graded,True,True,Marcus Garcia,B
+s1035,hw1,assignment,2026-09-18 23:59:00,2026-09-16 08:38:06,94.0,0.0,94.0,100.0,0,graded,True,False,Marcus Garcia,B
+s1035,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 10:59:29,10.0,0.0,10.0,10.0,0,graded,True,False,Marcus Garcia,B
+s1035,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 08:09:45,8.0,0.0,8.0,10.0,0,graded,True,False,Marcus Garcia,B
+s1035,hw2,assignment,2026-10-16 23:59:00,2026-10-16 16:06:11,89.0,0.0,89.0,100.0,0,graded,True,False,Marcus Garcia,B
+s1035,midterm,midterm,2026-10-23 23:59:00,2026-10-23 02:23:29,45.0,0.0,45.0,50.0,0,graded,True,False,Marcus Garcia,B
+s1035,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 08:41:31,10.0,0.0,10.0,10.0,0,graded,True,False,Marcus Garcia,B
+s1035,hw3,assignment,2026-11-06 23:59:00,2026-11-08 08:45:40,92.0,20.0,72.0,100.0,2,graded,True,False,Marcus Garcia,B
+s1035,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 16:38:18,6.0,0.0,6.0,10.0,0,graded,True,False,Marcus Garcia,B
+s1035,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Marcus Garcia,B
+s1035,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Marcus Garcia,B
+s1036,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 16:42:36,6.0,0.0,6.0,10.0,0,graded,True,True,Ines Quinn,B
+s1036,hw1,assignment,2026-09-18 23:59:00,2026-09-17 03:12:04,69.0,0.0,69.0,100.0,0,graded,True,False,Ines Quinn,B
+s1036,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 05:11:40,10.0,0.0,10.0,10.0,0,graded,True,False,Ines Quinn,B
+s1036,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 10:59:48,6.0,0.0,6.0,10.0,0,graded,True,False,Ines Quinn,B
+s1036,hw2,assignment,2026-10-16 23:59:00,2026-10-14 05:59:56,74.0,0.0,74.0,100.0,0,graded,True,False,Ines Quinn,B
+s1036,midterm,midterm,2026-10-23 23:59:00,2026-10-21 15:20:00,40.0,0.0,40.0,50.0,0,graded,True,False,Ines Quinn,B
+s1036,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 02:27:32,8.0,0.0,8.0,10.0,0,graded,True,False,Ines Quinn,B
+s1036,hw3,assignment,2026-11-06 23:59:00,2026-11-04 05:26:28,79.0,0.0,79.0,100.0,0,graded,True,False,Ines Quinn,B
+s1036,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 07:49:45,6.0,0.0,6.0,10.0,0,graded,True,False,Ines Quinn,B
+s1036,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Ines Quinn,B
+s1036,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Ines Quinn,B
+s1037,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 04:31:47,10.0,0.0,10.0,10.0,0,graded,True,False,Noah Dubois,B
+s1037,hw1,assignment,2026-09-18 23:59:00,2026-09-17 22:37:32,75.0,0.0,75.0,100.0,0,graded,True,False,Noah Dubois,B
+s1037,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 19:41:34,10.0,0.0,10.0,10.0,0,graded,True,False,Noah Dubois,B
+s1037,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 14:43:25,6.0,0.0,6.0,10.0,0,graded,True,True,Noah Dubois,B
+s1037,hw2,assignment,2026-10-16 23:59:00,2026-10-16 10:03:49,84.0,0.0,84.0,100.0,0,graded,True,False,Noah Dubois,B
+s1037,midterm,midterm,2026-10-23 23:59:00,2026-10-21 19:05:34,46.0,0.0,46.0,50.0,0,graded,True,False,Noah Dubois,B
+s1037,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 23:48:45,10.0,0.0,10.0,10.0,0,graded,True,False,Noah Dubois,B
+s1037,hw3,assignment,2026-11-06 23:59:00,2026-11-05 09:45:02,84.0,0.0,84.0,100.0,0,graded,True,False,Noah Dubois,B
+s1037,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 17:51:58,8.0,0.0,8.0,10.0,0,graded,True,False,Noah Dubois,B
+s1037,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Noah Dubois,B
+s1037,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Noah Dubois,B
+s1038,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 19:20:59,6.0,0.0,6.0,10.0,0,graded,True,False,Kofi Martin,B
+s1038,hw1,assignment,2026-09-18 23:59:00,2026-09-16 13:14:00,62.0,0.0,62.0,100.0,0,graded,True,False,Kofi Martin,B
+s1038,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 03:04:10,8.0,0.0,8.0,10.0,0,graded,True,False,Kofi Martin,B
+s1038,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 20:22:59,6.0,0.0,6.0,10.0,0,graded,True,False,Kofi Martin,B
+s1038,hw2,assignment,2026-10-16 23:59:00,2026-10-16 03:18:09,66.0,0.0,66.0,100.0,0,graded,True,False,Kofi Martin,B
+s1038,midterm,midterm,2026-10-23 23:59:00,2026-10-22 07:32:33,33.0,0.0,33.0,50.0,0,graded,True,False,Kofi Martin,B
+s1038,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 10:43:45,6.0,0.0,6.0,10.0,0,graded,True,False,Kofi Martin,B
+s1038,hw3,assignment,2026-11-06 23:59:00,2026-11-06 12:08:30,64.0,0.0,64.0,100.0,0,graded,True,False,Kofi Martin,B
+s1038,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 23:05:54,4.0,0.0,4.0,10.0,0,graded,True,True,Kofi Martin,B
+s1038,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Kofi Martin,B
+s1038,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Kofi Martin,B
+s1039,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 06:25:52,2.0,0.0,2.0,10.0,0,graded,True,False,Isabel Popov,B
+s1039,hw1,assignment,2026-09-18 23:59:00,2026-09-17 21:22:29,93.0,0.0,93.0,100.0,0,graded,True,False,Isabel Popov,B
+s1039,quiz2,quiz,2026-09-25 23:59:00,,0.0,0.0,0.0,10.0,0,missing_zero,True,True,Isabel Popov,B
+s1039,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 09:36:17,6.0,0.0,6.0,10.0,0,graded,True,False,Isabel Popov,B
+s1039,hw2,assignment,2026-10-16 23:59:00,2026-10-16 10:38:43,68.0,0.0,68.0,100.0,0,graded,True,False,Isabel Popov,B
+s1039,midterm,midterm,2026-10-23 23:59:00,2026-10-22 23:51:13,31.0,0.0,31.0,50.0,0,graded,True,False,Isabel Popov,B
+s1039,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 03:07:13,10.0,0.0,10.0,10.0,0,graded,True,False,Isabel Popov,B
+s1039,hw3,assignment,2026-11-06 23:59:00,2026-11-05 20:23:22,87.0,0.0,87.0,100.0,0,graded,True,False,Isabel Popov,B
+s1039,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 02:55:10,6.0,0.0,6.0,10.0,0,graded,True,False,Isabel Popov,B
+s1039,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Isabel Popov,B
+s1039,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Isabel Popov,B
+s1040,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 02:56:33,8.0,0.0,8.0,10.0,0,graded,True,False,Omar Okafor,B
+s1040,hw1,assignment,2026-09-18 23:59:00,2026-09-17 08:09:10,100.0,0.0,100.0,100.0,0,graded,True,False,Omar Okafor,B
+s1040,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 19:42:27,10.0,0.0,10.0,10.0,0,graded,True,False,Omar Okafor,B
+s1040,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 12:36:19,6.0,0.0,6.0,10.0,0,graded,True,True,Omar Okafor,B
+s1040,hw2,assignment,2026-10-16 23:59:00,2026-10-15 20:58:55,73.0,0.0,73.0,100.0,0,graded,True,False,Omar Okafor,B
+s1040,midterm,midterm,2026-10-23 23:59:00,2026-10-23 12:03:08,40.0,0.0,40.0,50.0,0,graded,True,False,Omar Okafor,B
+s1040,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 01:36:10,10.0,0.0,10.0,10.0,0,graded,True,False,Omar Okafor,B
+s1040,hw3,assignment,2026-11-06 23:59:00,2026-11-04 18:39:28,0.0,0.0,0.0,100.0,0,ungraded_excluded,False,False,Omar Okafor,B
+s1040,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 14:58:19,8.0,0.0,8.0,10.0,0,graded,True,False,Omar Okafor,B
+s1040,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Omar Okafor,B
+s1040,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Omar Okafor,B
+s1041,quiz1,quiz,2026-09-11 23:59:00,2026-09-14 09:07:01,8.0,3.0,5.0,10.0,3,graded,True,False,Sara Ito,B
+s1041,hw1,assignment,2026-09-18 23:59:00,2026-09-17 08:18:29,57.0,0.0,57.0,100.0,0,graded,True,False,Sara Ito,B
+s1041,quiz2,quiz,2026-09-25 23:59:00,2026-09-28 06:24:33,8.0,3.0,5.0,10.0,3,graded,True,False,Sara Ito,B
+s1041,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 15:15:33,2.0,0.0,2.0,10.0,0,graded,True,True,Sara Ito,B
+s1041,hw2,assignment,2026-10-16 23:59:00,2026-10-16 19:21:32,73.0,0.0,73.0,100.0,0,graded,True,False,Sara Ito,B
+s1041,midterm,midterm,2026-10-23 23:59:00,2026-10-23 16:54:24,34.0,0.0,34.0,50.0,0,graded,True,False,Sara Ito,B
+s1041,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 18:47:57,6.0,0.0,6.0,10.0,0,graded,True,False,Sara Ito,B
+s1041,hw3,assignment,2026-11-06 23:59:00,2026-11-07 08:33:45,0.0,0.0,0.0,100.0,0,ungraded_excluded,False,False,Sara Ito,B
+s1041,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 14:48:37,6.0,0.0,6.0,10.0,0,graded,True,False,Sara Ito,B
+s1041,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Sara Ito,B
+s1041,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Sara Ito,B
+s1042,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 05:08:18,4.0,0.0,4.0,10.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,hw1,assignment,2026-09-18 23:59:00,2026-09-17 16:26:40,71.0,0.0,71.0,100.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 01:47:26,4.0,0.0,4.0,10.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 04:12:45,4.0,0.0,4.0,10.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,hw2,assignment,2026-10-16 23:59:00,2026-10-15 06:48:47,67.0,0.0,67.0,100.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,midterm,midterm,2026-10-23 23:59:00,2026-10-21 15:56:36,34.0,0.0,34.0,50.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 15:52:39,10.0,0.0,10.0,10.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,hw3,assignment,2026-11-06 23:59:00,2026-11-05 16:14:47,54.0,0.0,54.0,100.0,0,graded,True,False,Ravi Adeyemi,B
+s1042,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 06:06:23,2.0,0.0,2.0,10.0,0,graded,True,True,Ravi Adeyemi,B
+s1042,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Ravi Adeyemi,B
+s1042,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Ravi Adeyemi,B
+s1043,quiz1,quiz,2026-09-11 23:59:00,2026-09-10 18:22:27,10.0,0.0,10.0,10.0,0,graded,True,False,Amara Petrova,B
+s1043,hw1,assignment,2026-09-18 23:59:00,2026-09-16 03:31:33,67.0,0.0,67.0,100.0,0,graded,True,False,Amara Petrova,B
+s1043,quiz2,quiz,2026-09-25 23:59:00,2026-09-25 15:25:10,8.0,0.0,8.0,10.0,0,graded,True,False,Amara Petrova,B
+s1043,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 02:15:02,6.0,0.0,6.0,10.0,0,graded,True,True,Amara Petrova,B
+s1043,hw2,assignment,2026-10-16 23:59:00,2026-10-14 04:35:51,80.0,0.0,80.0,100.0,0,graded,True,False,Amara Petrova,B
+s1043,midterm,midterm,2026-10-23 23:59:00,2026-10-23 04:18:46,41.0,0.0,41.0,50.0,0,graded,True,False,Amara Petrova,B
+s1043,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 22:09:12,10.0,0.0,10.0,10.0,0,graded,True,False,Amara Petrova,B
+s1043,hw3,assignment,2026-11-06 23:59:00,2026-11-04 09:23:15,79.0,0.0,79.0,100.0,0,graded,True,False,Amara Petrova,B
+s1043,quiz5,quiz,2026-11-13 23:59:00,2026-11-12 10:39:43,6.0,0.0,6.0,10.0,0,graded,True,False,Amara Petrova,B
+s1043,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Amara Petrova,B
+s1043,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Amara Petrova,B
+s1044,quiz1,quiz,2026-09-11 23:59:00,2026-09-11 06:39:18,10.0,0.0,10.0,10.0,0,graded,True,False,Owen Aziz,B
+s1044,hw1,assignment,2026-09-18 23:59:00,2026-09-17 22:20:28,87.0,0.0,87.0,100.0,0,graded,True,False,Owen Aziz,B
+s1044,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 21:55:11,10.0,0.0,10.0,10.0,0,graded,True,False,Owen Aziz,B
+s1044,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 05:20:44,8.0,0.0,8.0,10.0,0,graded,True,True,Owen Aziz,B
+s1044,hw2,assignment,2026-10-16 23:59:00,2026-10-15 05:05:48,84.0,0.0,84.0,100.0,0,graded,True,False,Owen Aziz,B
+s1044,midterm,midterm,2026-10-23 23:59:00,,0.0,0.0,0.0,50.0,0,missing_zero,True,False,Owen Aziz,B
+s1044,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 06:21:27,10.0,0.0,10.0,10.0,0,graded,True,False,Owen Aziz,B
+s1044,hw3,assignment,2026-11-06 23:59:00,2026-11-05 08:26:33,100.0,0.0,100.0,100.0,0,graded,True,False,Owen Aziz,B
+s1044,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 21:15:39,10.0,0.0,10.0,10.0,0,graded,True,False,Owen Aziz,B
+s1044,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Owen Aziz,B
+s1044,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Owen Aziz,B
+s1045,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 14:31:18,8.0,0.0,8.0,10.0,0,graded,True,False,Layla Vega,C
+s1045,hw1,assignment,2026-09-18 23:59:00,2026-09-17 05:13:31,73.0,0.0,73.0,100.0,0,graded,True,False,Layla Vega,C
+s1045,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 11:02:16,6.0,0.0,6.0,10.0,0,graded,True,True,Layla Vega,C
+s1045,quiz3,quiz,2026-10-09 23:59:00,2026-10-08 08:33:20,6.0,0.0,6.0,10.0,0,graded,True,False,Layla Vega,C
+s1045,hw2,assignment,2026-10-16 23:59:00,2026-10-16 13:10:32,65.0,0.0,65.0,100.0,0,graded,True,False,Layla Vega,C
+s1045,midterm,midterm,2026-10-23 23:59:00,2026-10-21 10:56:34,28.0,0.0,28.0,50.0,0,graded,True,False,Layla Vega,C
+s1045,quiz4,quiz,2026-10-30 23:59:00,2026-10-29 12:12:45,8.0,0.0,8.0,10.0,0,graded,True,False,Layla Vega,C
+s1045,hw3,assignment,2026-11-06 23:59:00,2026-11-06 06:22:04,59.0,0.0,59.0,100.0,0,graded,True,False,Layla Vega,C
+s1045,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 01:01:59,6.0,0.0,6.0,10.0,0,graded,True,False,Layla Vega,C
+s1045,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Layla Vega,C
+s1045,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Layla Vega,C
+s1046,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 21:19:06,8.0,0.0,8.0,10.0,0,graded,True,False,Ben Shah,C
+s1046,hw1,assignment,2026-09-18 23:59:00,2026-09-17 07:07:11,77.0,0.0,77.0,100.0,0,graded,True,False,Ben Shah,C
+s1046,quiz2,quiz,2026-09-25 23:59:00,2026-09-24 07:56:35,8.0,0.0,8.0,10.0,0,graded,True,False,Ben Shah,C
+s1046,quiz3,quiz,2026-10-09 23:59:00,2026-10-09 19:56:42,6.0,0.0,6.0,10.0,0,graded,True,True,Ben Shah,C
+s1046,hw2,assignment,2026-10-16 23:59:00,2026-10-16 00:08:42,87.0,0.0,87.0,100.0,0,graded,True,False,Ben Shah,C
+s1046,midterm,midterm,2026-10-23 23:59:00,2026-10-22 03:50:39,34.0,0.0,34.0,50.0,0,graded,True,False,Ben Shah,C
+s1046,quiz4,quiz,2026-10-30 23:59:00,2026-10-30 00:33:05,6.0,0.0,6.0,10.0,0,graded,True,False,Ben Shah,C
+s1046,hw3,assignment,2026-11-06 23:59:00,2026-11-05 13:19:08,63.0,0.0,63.0,100.0,0,graded,True,False,Ben Shah,C
+s1046,quiz5,quiz,2026-11-13 23:59:00,2026-11-11 19:52:38,8.0,0.0,8.0,10.0,0,graded,True,False,Ben Shah,C
+s1046,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Ben Shah,C
+s1046,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Ben Shah,C
+s1047,quiz1,quiz,2026-09-11 23:59:00,2026-09-09 23:23:03,10.0,0.0,10.0,10.0,0,graded,True,False,Mei Walsh,C
+s1047,hw1,assignment,2026-09-18 23:59:00,2026-09-18 22:54:26,100.0,0.0,100.0,100.0,0,graded,True,False,Mei Walsh,C
+s1047,quiz2,quiz,2026-09-25 23:59:00,2026-09-23 03:45:33,10.0,0.0,10.0,10.0,0,graded,True,False,Mei Walsh,C
+s1047,quiz3,quiz,2026-10-09 23:59:00,2026-10-07 05:43:52,6.0,0.0,6.0,10.0,0,graded,True,True,Mei Walsh,C
+s1047,hw2,assignment,2026-10-16 23:59:00,2026-10-14 15:51:50,80.0,0.0,80.0,100.0,0,graded,True,False,Mei Walsh,C
+s1047,midterm,midterm,2026-10-23 23:59:00,2026-10-21 03:19:04,44.0,0.0,44.0,50.0,0,graded,True,False,Mei Walsh,C
+s1047,quiz4,quiz,2026-10-30 23:59:00,2026-10-28 06:19:51,8.0,0.0,8.0,10.0,0,graded,True,False,Mei Walsh,C
+s1047,hw3,assignment,2026-11-06 23:59:00,2026-11-04 20:46:56,100.0,0.0,100.0,100.0,0,graded,True,False,Mei Walsh,C
+s1047,quiz5,quiz,2026-11-13 23:59:00,2026-11-13 23:25:13,10.0,0.0,10.0,10.0,0,graded,True,False,Mei Walsh,C
+s1047,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Mei Walsh,C
+s1047,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Mei Walsh,C
+s9001,quiz1,quiz,2026-09-11 23:59:00,2026-09-08 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Test Student,A
+s9001,hw1,assignment,2026-09-18 23:59:00,2026-09-15 23:59:00,100.0,0.0,100.0,100.0,0,graded,True,False,Test Student,A
+s9001,quiz2,quiz,2026-09-25 23:59:00,2026-09-22 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Test Student,A
+s9001,quiz3,quiz,2026-10-09 23:59:00,2026-10-06 23:59:00,8.0,0.0,8.0,10.0,0,graded,True,True,Test Student,A
+s9001,hw2,assignment,2026-10-16 23:59:00,2026-10-13 23:59:00,100.0,0.0,100.0,100.0,0,graded,True,False,Test Student,A
+s9001,midterm,midterm,2026-10-23 23:59:00,2026-10-20 23:59:00,49.0,0.0,49.0,50.0,0,graded,True,False,Test Student,A
+s9001,quiz4,quiz,2026-10-30 23:59:00,2026-10-27 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Test Student,A
+s9001,hw3,assignment,2026-11-06 23:59:00,2026-11-03 23:59:00,100.0,0.0,100.0,100.0,0,graded,True,False,Test Student,A
+s9001,quiz5,quiz,2026-11-13 23:59:00,2026-11-10 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Test Student,A
+s9001,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Test Student,A
+s9001,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Test Student,A
+s9002,quiz1,quiz,2026-09-11 23:59:00,2026-09-08 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Sandbox TA,B
+s9002,hw1,assignment,2026-09-18 23:59:00,2026-09-15 23:59:00,100.0,0.0,100.0,100.0,0,graded,True,False,Sandbox TA,B
+s9002,quiz2,quiz,2026-09-25 23:59:00,2026-09-22 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Sandbox TA,B
+s9002,quiz3,quiz,2026-10-09 23:59:00,2026-10-06 23:59:00,8.0,0.0,8.0,10.0,0,graded,True,True,Sandbox TA,B
+s9002,hw2,assignment,2026-10-16 23:59:00,2026-10-13 23:59:00,100.0,0.0,100.0,100.0,0,graded,True,False,Sandbox TA,B
+s9002,midterm,midterm,2026-10-23 23:59:00,2026-10-20 23:59:00,42.0,0.0,42.0,50.0,0,graded,True,False,Sandbox TA,B
+s9002,quiz4,quiz,2026-10-30 23:59:00,2026-10-27 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Sandbox TA,B
+s9002,hw3,assignment,2026-11-06 23:59:00,2026-11-03 23:59:00,100.0,0.0,100.0,100.0,0,graded,True,False,Sandbox TA,B
+s9002,quiz5,quiz,2026-11-13 23:59:00,2026-11-10 23:59:00,10.0,0.0,10.0,10.0,0,graded,True,False,Sandbox TA,B
+s9002,quiz6,quiz,2026-11-27 23:59:00,,0.0,0.0,0.0,10.0,0,not_due,False,False,Sandbox TA,B
+s9002,hw4,assignment,2026-12-04 23:59:00,,0.0,0.0,0.0,100.0,0,not_due,False,False,Sandbox TA,B
